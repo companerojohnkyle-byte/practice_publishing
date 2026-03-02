@@ -1,10 +1,11 @@
 from tkinter import *
 root = Tk()
 
-fullName = Label(root, text="John Kyle P. Compañero")
-programBlock = Label(root, text="BSCPE 1-4")
+def ifClick():
+    whenClicked = Label(root, text="You've just clicked the button")
+    whenClicked.pack()
 
-fullName.grid(row=0, column=0)
-programBlock.grid(row=0, column=1)
+mainButton = Button(root, text="Click Here", command=ifClick)
+mainButton.pack()
 
 root.mainloop()
